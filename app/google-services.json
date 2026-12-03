@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "553073078728",
+    "project_id": "tictactoe-113b9",
+    "storage_bucket": "tictactoe-113b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553073078728:android:200ad60ab4bd6d8ccbd0fd",
+        "android_client_info": {
+          "package_name": "com.example.tictactoe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhpAdSjd3bRRQD8ZdCxei_6kqipEpNeYE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
